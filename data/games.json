@@ -1,5 +1,68 @@
 [
   {
+    "id": "origo",
+    "title": "ORIGO",
+    "accent": "#C9A227",
+    "symbol": "核",
+    "description": "複素数平面で戦う対戦ボードゲーム。味方の『中心』を決めて、z′ = c + w(z − c) で駒を動かす。原点を制圧するか、相手を詰ませれば勝ち。CPU対戦、ふたり対戦、詰めORIGO（作って交換もできる）つき。",
+    "genre": "複素数平面／対戦ボードゲーム",
+    "image": null,
+    "logo": "assets/logos/origo-logo.png",
+    "logoWebp": "assets/logos/origo-logo.webp",
+    "logoWidth": 594,
+    "logoHeight": 120,
+    "logoTone": "dark",
+    "url": "https://asumax1128.github.io/mathchess/",
+    "catchphrase": "複素数平面の変換対局",
+    "overview": "数学C「複素数平面」の変換そのもので戦う、7×7の対戦ボードゲームです。自分の駒は、味方の中心 c を決めると z′ = c + w(z − c) の変換で一斉に動き方が変わります。中心を動かす・失うことは、自軍すべての駒の動きを書き換えること。相手の核 POLUS を詰めるか、自分の POLUS を原点に置いて相手の1手をしのげば勝ちです。駒は POLUS・ROTA・IMAGO・SPIRA・MAGNA の5種（合わせて PRISM）。天文盤を思わせる金と銀のコイン駒で対局します。",
+    "features": [
+      "中心 c と変換 w で全駒が動く、複素数平面ならではの読み合い。駒に触れると、跳べる点と変換の式がその場で表示されます。",
+      "勝ち方は2つ。相手の POLUS を詰めるか、自分の POLUS を原点 O に置いて相手の1手をしのぐ「原点制圧」。120手で引き分けです。",
+      "CPUは読みの深さと棋風の違う4人。入門のテオ（1手読み）、標準のミラ（2手読み）、上級のセレス（3手読み）、達人のノクス（4手読み）。",
+      "1台で交互に指す「ふたりで対局」、7ステップのチュートリアル、対局後には勝因・敗因を振り返る「ふりかえり」つき。",
+      "「詰めORIGO」は あと1手〜3手の24問。自分の詰めを作って、コードで友達と交換もできます。対局の棋譜コードの読み込み・書き出しにも対応。"
+    ],
+    "beginnerTip": "まずはチュートリアル（7ステップ）から。そのあとテオ（入門）相手に、駒を長押しして変換のプレビューを見ながら指すと、動きの仕組みがつかめます。",
+    "howToPlay": [
+      "相手（CPUの強さ、または「ふたりで対局」）と手番（先手・後手・おまかせ）を選んで、対局開始。",
+      "自分の駒をタップすると、その駒が跳べる点と、使われる変換 z′ = c + w(z − c) が表示されます。もう一度タップで確定します。",
+      "中心 c は味方の駒です。中心を動かしたり取られたりすると、味方全員の動きが変わります。中心の守りが勝敗を分けます。",
+      "相手の POLUS（核）を逃げ場のない状態にすれば勝ち。または自分の POLUS を原点 O に置き、相手の1手をしのいでも勝ちです。",
+      "投了や待った（ふたり対戦では2手まで）もできます。対局後は「ふりかえり」で勝因・敗因を確認できます。"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/origo/origo-title.webp",
+        "original": "assets/screenshots/origo/origo-title.jpeg",
+        "width": 870,
+        "height": 1536,
+        "caption": "タイトル画面。天文盤に浮かぶ ORIGO と PRISM の五駒"
+      },
+      {
+        "src": "assets/screenshots/origo/origo-battle.webp",
+        "original": "assets/screenshots/origo/origo-battle.jpeg",
+        "width": 870,
+        "height": 1536,
+        "caption": "対局中。7×7の複素数平面で金と銀のコイン駒が戦う"
+      },
+      {
+        "src": "assets/screenshots/origo/origo-tsume.webp",
+        "original": "assets/screenshots/origo/origo-tsume.jpeg",
+        "width": 870,
+        "height": 1536,
+        "caption": "「詰めORIGO」の問題選択。あと1手〜3手・全24問"
+      }
+    ],
+    "categories": [
+      "strategy",
+      "logic"
+    ],
+    "tags": [
+      "複素数平面",
+      "ボードゲーム"
+    ]
+  },
+  {
     "id": "factor-factor",
     "title": "FACTOR×FACTOR",
     "accent": "#60C9F5",
@@ -545,128 +608,6 @@
     "tags": [
       "図形",
       "発見"
-    ]
-  },
-  {
-    "id": "proof-bluff",
-    "title": "Proof×BLUFF",
-    "accent": "#FF827B",
-    "symbol": "◇",
-    "description": "命題カードを組み合わせ、相手の秘密の数を推理せよ！ 「かつ」「または」の論理に、嘘やぼかし、ダウトの駆け引きが絡み合う心理戦ゲーム。",
-    "genre": "論理推理／ブラフ",
-    "image": null,
-    "logo": "assets/logos/proof-bluff.png",
-    "url": "https://asumax1128.github.io/proof-bluff/",
-    "overview": "相手が隠した数を、命題カードの質問で絞り込む推理ゲームです。カードは1枚で使うだけでなく、2枚を「かつ」「または」でつなぐこともできます。ただし、返ってくる答えをそのまま信じてよいとは限りません。嘘あり設定では、1回の嘘に加え、真実でありながら情報を弱める「ぼかし」も登場。尋問やダウトを使う判断も勝負を左右します。まずはCPU戦のイージーや嘘なし設定から、論理で候補を絞る面白さに触れてみましょう。",
-    "features": [
-      "命題カードを「かつ」「または」で組み合わせて質問。",
-      "嘘あり設定では1回の嘘を使用可能。真実の情報を弱めるぼかしもあり、回数に制限があります。",
-      "CPU戦とオンライン1対1。候補を自動整理するイージーや嘘なし設定も用意。"
-    ],
-    "howToPlay": [
-      "1対1では互いに秘密の数を持ち、相手の数を先に当てることを目指します。",
-      "カード1枚、または2枚を「かつ」「または」でつないで質問します。回答から候補を絞りましょう。",
-      "嘘あり設定では1回の嘘を使えます。ぼかしは真実ですが情報の弱い回答で、回数に制限があります。",
-      "1回だけの尋問には嘘もぼかしも使えません。ダウト成功ならもう一度行動、失敗や数の宣言を外した場合は1回休みです。"
-    ],
-    "screenshots": [
-      {
-        "src": "assets/screenshots/proof-bluff/IMG_0443.webp",
-        "original": "assets/screenshots/proof-bluff/IMG_0443.jpg",
-        "width": 1200,
-        "height": 2041,
-        "caption": "命題を組み合わせて質問し、相手の数字に迫れ。"
-      },
-      {
-        "src": "assets/screenshots/proof-bluff/IMG_0444.webp",
-        "original": "assets/screenshots/proof-bluff/IMG_0444.jpg",
-        "width": 1200,
-        "height": 2154,
-        "caption": "その答えは真実か、それともブラフか。"
-      },
-      {
-        "src": "assets/screenshots/proof-bluff/IMG_0445.webp",
-        "original": "assets/screenshots/proof-bluff/IMG_0445.jpg",
-        "width": 1200,
-        "height": 1588,
-        "caption": "答えを分析し、論理で候補を絞り込もう。"
-      }
-    ],
-    "catchphrase": "論理で追い詰めろ。嘘を見破れ。",
-    "logoWidth": 900,
-    "logoHeight": 506,
-    "logoTone": "dark",
-    "beginnerTip": "CPU戦のイージー・嘘なし設定で、質問による絞り込みから。",
-    "categories": [
-      "logic",
-      "mind"
-    ],
-    "tags": [
-      "論理",
-      "心理戦"
-    ]
-  },
-  {
-    "id": "origo",
-    "title": "ORIGO",
-    "accent": "#C9A227",
-    "symbol": "核",
-    "description": "複素数平面で戦う対戦ボードゲーム。味方の『中心』を決めて、z′ = c + w(z − c) で駒を動かす。原点を制圧するか、相手を詰ませれば勝ち。CPU対戦、ふたり対戦、詰めORIGO（作って交換もできる）つき。",
-    "genre": "複素数平面／対戦ボードゲーム",
-    "image": null,
-    "logo": "assets/logos/origo-logo.png",
-    "logoWebp": "assets/logos/origo-logo.webp",
-    "logoWidth": 594,
-    "logoHeight": 120,
-    "logoTone": "dark",
-    "url": "https://asumax1128.github.io/mathchess/",
-    "catchphrase": "複素数平面の変換対局",
-    "overview": "数学C「複素数平面」の変換そのもので戦う、7×7の対戦ボードゲームです。自分の駒は、味方の中心 c を決めると z′ = c + w(z − c) の変換で一斉に動き方が変わります。中心を動かす・失うことは、自軍すべての駒の動きを書き換えること。相手の核 POLUS を詰めるか、自分の POLUS を原点に置いて相手の1手をしのげば勝ちです。駒は POLUS・ROTA・IMAGO・SPIRA・MAGNA の5種（合わせて PRISM）。天文盤を思わせる金と銀のコイン駒で対局します。",
-    "features": [
-      "中心 c と変換 w で全駒が動く、複素数平面ならではの読み合い。駒に触れると、跳べる点と変換の式がその場で表示されます。",
-      "勝ち方は2つ。相手の POLUS を詰めるか、自分の POLUS を原点 O に置いて相手の1手をしのぐ「原点制圧」。120手で引き分けです。",
-      "CPUは読みの深さと棋風の違う4人。入門のテオ（1手読み）、標準のミラ（2手読み）、上級のセレス（3手読み）、達人のノクス（4手読み）。",
-      "1台で交互に指す「ふたりで対局」、7ステップのチュートリアル、対局後には勝因・敗因を振り返る「ふりかえり」つき。",
-      "「詰めORIGO」は あと1手〜3手の24問。自分の詰めを作って、コードで友達と交換もできます。対局の棋譜コードの読み込み・書き出しにも対応。"
-    ],
-    "beginnerTip": "まずはチュートリアル（7ステップ）から。そのあとテオ（入門）相手に、駒を長押しして変換のプレビューを見ながら指すと、動きの仕組みがつかめます。",
-    "howToPlay": [
-      "相手（CPUの強さ、または「ふたりで対局」）と手番（先手・後手・おまかせ）を選んで、対局開始。",
-      "自分の駒をタップすると、その駒が跳べる点と、使われる変換 z′ = c + w(z − c) が表示されます。もう一度タップで確定します。",
-      "中心 c は味方の駒です。中心を動かしたり取られたりすると、味方全員の動きが変わります。中心の守りが勝敗を分けます。",
-      "相手の POLUS（核）を逃げ場のない状態にすれば勝ち。または自分の POLUS を原点 O に置き、相手の1手をしのいでも勝ちです。",
-      "投了や待った（ふたり対戦では2手まで）もできます。対局後は「ふりかえり」で勝因・敗因を確認できます。"
-    ],
-    "screenshots": [
-      {
-        "src": "assets/screenshots/origo/origo-title.webp",
-        "original": "assets/screenshots/origo/origo-title.jpeg",
-        "width": 870,
-        "height": 1536,
-        "caption": "タイトル画面。天文盤に浮かぶ ORIGO と PRISM の五駒"
-      },
-      {
-        "src": "assets/screenshots/origo/origo-battle.webp",
-        "original": "assets/screenshots/origo/origo-battle.jpeg",
-        "width": 870,
-        "height": 1536,
-        "caption": "対局中。7×7の複素数平面で金と銀のコイン駒が戦う"
-      },
-      {
-        "src": "assets/screenshots/origo/origo-tsume.webp",
-        "original": "assets/screenshots/origo/origo-tsume.jpeg",
-        "width": 870,
-        "height": 1536,
-        "caption": "「詰めORIGO」の問題選択。あと1手〜3手・全24問"
-      }
-    ],
-    "categories": [
-      "strategy",
-      "logic"
-    ],
-    "tags": [
-      "複素数平面",
-      "ボードゲーム"
     ]
   }
 ]
