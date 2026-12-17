@@ -609,5 +609,81 @@
       "図形",
       "発見"
     ]
+  },
+  {
+    "id": "17walk",
+    "title": "17歩",
+    "accent": "#C8102E",
+    "symbol": "歩",
+    "description": "34枚から13枚を選んでテンパイを組み、残りの牌から17枚を交互に切っていく2人対戦の麻雀。ロンできるのは満貫以上だけ。相手の当たり牌＝「地雷」を避けながら、自分の地雷を踏ませろ。CPU戦・オンライン対戦に対応。",
+    "genre": "麻雀変則ルール／2人対戦の読み合い",
+    "image": null,
+    "logo": "assets/logos/17walk-logo.png",
+    "logoWebp": "assets/logos/17walk-logo.webp",
+    "logoWidth": 476,
+    "logoHeight": 282,
+    "logoTone": "light",
+    "url": "https://asumax1128.github.io/17walk/",
+    "catchphrase": "踏むか、踏ませるか。",
+    "overview": "17歩は、2人で遊ぶ変則ルールの麻雀です。まず賭け金を交渉し、サイコロで先攻を決めます。それぞれ自分の34枚の山から13枚を選んで手牌を作り、残り21枚から1枚ずつ交互に捨てていきます。ツモはなく、ロンできるのは相手の捨て牌だけ。しかも満貫以上の手でなければアガれません。17枚ずつ切り終えて誰もロンしなければ流局で、賭け金は次の局に持ち越されて倍になります。相手の当たり牌、つまり「地雷」を読み切って、最後まで踏まずに歩き切れるか。持ち金が尽きると、悪魔の金貸しが現れることも……。",
+    "features": [
+      "CPU対戦（弱・中・強の3人）、同じ端末での2人対戦、部屋コードで遊べるオンライン対戦、ひとりで手牌作りを練習するモード。",
+      "賭け金の交渉、裏ドラ、一発・河底撈魚、役満まで入った本格的な点数計算。",
+      "1局目の捨て牌の時点でテンパイなら自動でリーチ。フリテンの見逃しにも注意。",
+      "白黒の劇画調の画面と、手作りのBGM・効果音。ロンの瞬間は全画面の演出が入る。"
+    ],
+    "beginnerTip": "まずは「CPU対戦・弱」で流れをつかもう。手牌作りは「手牌作り練習」で何度でも試せます。",
+    "howToPlay": [
+      "まずは「CPU対戦・弱」で流れをつかもう。",
+      "手牌作りでは、満貫以上でテンパイする13枚を選ぶ（「手牌作り練習」で練習できる）。",
+      "捨てるときは、相手の捨て牌とリーチを見て、通りそうな牌から切っていく。",
+      "友だちと遊ぶなら「オンライン対戦」でルームを作り、表示される5文字のコードを相手に伝える。"
+    ],
+    "screenshots": [
+      {
+        "src": "assets/screenshots/17walk/17walk-title.webp",
+        "original": "assets/screenshots/17walk/17walk-title.jpeg",
+        "width": 840,
+        "height": 1720,
+        "caption": "タイトル画面。オンライン対戦／CPU対戦（弱・中・強）／同じ端末で2人対戦／手牌作り練習"
+      },
+      {
+        "src": "assets/screenshots/17walk/17walk-bet.webp",
+        "original": "assets/screenshots/17walk/17walk-bet.jpeg",
+        "width": 840,
+        "height": 1720,
+        "caption": "局ごとに賭け金を交渉する"
+      },
+      {
+        "src": "assets/screenshots/17walk/17walk-build.webp",
+        "original": "assets/screenshots/17walk/17walk-build.jpeg",
+        "width": 840,
+        "height": 1720,
+        "caption": "34枚の山から13枚を選んで手牌を作る"
+      },
+      {
+        "src": "assets/screenshots/17walk/17walk-play.webp",
+        "original": "assets/screenshots/17walk/17walk-play.jpeg",
+        "width": 840,
+        "height": 1720,
+        "caption": "交互に1枚ずつ切り合う。通れば「セーフ」"
+      },
+      {
+        "src": "assets/screenshots/17walk/17walk-ron.webp",
+        "original": "assets/screenshots/17walk/17walk-ron.jpeg",
+        "width": 840,
+        "height": 1720,
+        "caption": "ロンの瞬間の劇画演出"
+      }
+    ],
+    "categories": [
+      "strategy",
+      "mind"
+    ],
+    "tags": [
+      "麻雀",
+      "読み合い",
+      "オンライン対戦"
+    ]
   }
 ]
